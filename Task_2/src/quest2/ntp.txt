@@ -1,0 +1,8 @@
+Для взаимодействия между ntp-клиентом и ntp-сервером используется протокол UDP (User Datagram Protocol). 
+Используется:
+Source Port: 123
+Destination Port: 123
+
+
+Передаваемое в первом NTP-пакете значение Transmit timestamp:
+Transmit Timestamp: Mar  1, 2002 00:08:45.681651084 UTC

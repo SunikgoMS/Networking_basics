@@ -1,0 +1,6 @@
+В DNS-запросе видны:
+my.site: type A, class IN
+
+
+Какие source- и destination-порты используются при DNS-запросах?
+User Datagram Protocol, Src Port: 51227, Dst Port: 53

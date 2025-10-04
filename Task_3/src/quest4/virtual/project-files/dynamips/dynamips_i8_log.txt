@@ -1,0 +1,22 @@
+Feb 11 12:11:08.772 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Feb 11 12:11:08.772 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 38163.
+Feb 11 12:11:08.780 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 11 12:11:08.780 HYPERVISOR: exec_cmd: hypervisor working_dir /home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips 
+Feb 11 12:11:08.780 GENERAL: working_dir=/home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips
+Feb 11 12:11:08.781 HYPERVISOR: exec_cmd: hypervisor working_dir /home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips/0d712263-8d98-43f7-a9bd-782934ab95ec 
+Feb 11 12:11:08.781 GENERAL: working_dir=/home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips/0d712263-8d98-43f7-a9bd-782934ab95ec
+Feb 11 12:11:08.781 HYPERVISOR: exec_cmd: vm create R1 2 c3745 
+Feb 11 12:11:08.782 VM: VM R1 created.
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5005 
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: vm get_status R1 
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60aa72bc 
+Feb 11 12:11:08.782 HYPERVISOR: exec_cmd: vm set_ios R1 /home/nik/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Feb 11 12:11:08.783 HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c402.70f5.0000 
+Feb 11 12:11:08.783 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Feb 11 12:11:08.783 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+Feb 11 12:11:08.783 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5005 
+Feb 11 12:11:09.107 HYPERVISOR: exec_cmd: nio create_udp udp-284b4822-b9e2-4955-87fc-d31be37d166a 10018 127.0.0.1 10019 
+Feb 11 12:11:09.312 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-284b4822-b9e2-4955-87fc-d31be37d166a 
+Feb 11 12:11:09.313 HYPERVISOR: exec_cmd: vm get_status R1 

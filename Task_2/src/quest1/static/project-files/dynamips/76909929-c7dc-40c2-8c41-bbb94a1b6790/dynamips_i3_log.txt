@@ -1,0 +1,26 @@
+Feb 04 12:39:52.240 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Feb 04 12:39:52.240 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 44671.
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: hypervisor working_dir /home/nick/GNS3/projects/static/project-files/dynamips 
+Feb 04 12:39:52.248 GENERAL: working_dir=/home/nick/GNS3/projects/static/project-files/dynamips
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: hypervisor working_dir /home/nick/GNS3/projects/static/project-files/dynamips/948cd8e2-3ab5-431c-85dd-a99a905bba79 
+Feb 04 12:39:52.248 GENERAL: working_dir=/home/nick/GNS3/projects/static/project-files/dynamips/948cd8e2-3ab5-431c-85dd-a99a905bba79
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: vm create R3 3 c3745 
+Feb 04 12:39:52.248 VM: VM R3 created.
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5002 
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: c3745 get_mac_addr R3 
+Feb 04 12:39:52.248 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: vm get_status R3 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: vm set_idle_pc R3 0x61234790 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: vm set_ios R3 /home/nick/Загрузки/IOS/c3745-adventerprisek9-mz.124-25.image 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: c3745 set_mac_addr R3 c403.367c.0000 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: vm set_nvram R3 256 
+Feb 04 12:39:52.249 HYPERVISOR: exec_cmd: vm set_ram R3 256 
+Feb 04 12:39:52.742 HYPERVISOR: exec_cmd: nio create_udp udp-51499aa8-a19a-4f52-b044-c12a63cbb39f 10010 127.0.0.1 10011 
+Feb 04 12:39:52.948 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 1 udp-51499aa8-a19a-4f52-b044-c12a63cbb39f 
+Feb 04 12:39:52.948 HYPERVISOR: exec_cmd: vm get_status R3 
+Feb 04 12:40:08.522 HYPERVISOR: exec_cmd: vm set_ghost_status R3 2 
+Feb 04 12:40:08.522 HYPERVISOR: exec_cmd: vm set_ghost_file R3 /home/nick/GNS3/projects/static/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Feb 04 12:40:08.522 HYPERVISOR: exec_cmd: vm get_status R3 
+Feb 04 12:40:08.536 HYPERVISOR: exec_cmd: vm set_config R3 configs/i3_startup-config.cfg 
+Feb 04 12:40:08.536 HYPERVISOR: exec_cmd: vm start R3 

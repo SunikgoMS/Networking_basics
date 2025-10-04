@@ -1,0 +1,15 @@
+Feb 11 12:11:08.821 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Feb 11 12:11:08.821 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 44231.
+Feb 11 12:11:08.829 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 11 12:11:08.829 HYPERVISOR: exec_cmd: hypervisor working_dir /home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips 
+Feb 11 12:11:08.829 GENERAL: working_dir=/home/nik/CbS3_Networking_basics_Part_3-1/src/quest4/virtual/project-files/dynamips
+Feb 11 12:11:08.829 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Feb 11 12:11:09.068 HYPERVISOR: exec_cmd: nio create_udp udp-9b1a473b-02d5-4d4b-8ffe-150cc054c790 10013 127.0.0.1 10012 
+Feb 11 12:11:09.068 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-9b1a473b-02d5-4d4b-8ffe-150cc054c790 
+Feb 11 12:11:09.081 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-9b1a473b-02d5-4d4b-8ffe-150cc054c790 1 
+Feb 11 12:11:09.319 HYPERVISOR: exec_cmd: nio create_udp udp-aa08d6d6-00c9-4a14-b1f9-6cac43674f0d 10017 127.0.0.1 10016 
+Feb 11 12:11:09.320 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-aa08d6d6-00c9-4a14-b1f9-6cac43674f0d 
+Feb 11 12:11:09.322 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-aa08d6d6-00c9-4a14-b1f9-6cac43674f0d 1 
+Feb 11 12:11:09.347 HYPERVISOR: exec_cmd: nio create_udp udp-37762bf3-ed70-41e9-bd39-9f358fd56f0e 10020 127.0.0.1 10021 
+Feb 11 12:11:09.347 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-37762bf3-ed70-41e9-bd39-9f358fd56f0e 
+Feb 11 12:11:09.362 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-37762bf3-ed70-41e9-bd39-9f358fd56f0e 1 

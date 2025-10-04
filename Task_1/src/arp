@@ -1,0 +1,26 @@
+На какой MAC адрес в первом ARP пакете отправляется запрос? Как называется данный адрес? Обрати внимание, от какого MAC-адреса исходит ответный пакет.
+
+В превом ARP-пакете запрос направляется на широковоещательный (broadcast) адрес FF:FF:FF:FF:FF:FF.
+Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+23.815592	c4:02:2f:34:00:00	Broadcast	ARP	60	Who has 192.168.1.2? Tell 192.168.1.1
+вторым пакетом идет ответ устройства с ip-адресом 192.168.1.2 для нашего устройства с адресом 192.168.1.1:
+23.826214	c4:01:2f:10:00:00	c4:02:2f:34:00:00	ARP	60	192.168.1.2 is at c4:01:2f:10:00:00
+Sender MAC address: c4:01:2f:10:00:00 (c4:01:2f:10:00:00)
+Sender IP address: 192.168.1.2
+Target MAC address: c4:02:2f:34:00:00 (c4:02:2f:34:00:00)
+Target IP address: 192.168.1.1
+
+
+ARP таблица до пинга до соседнего маршрутизатора
+
+rostov#show arp
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  192.168.1.1             -   c402.2f34.0000  ARPA   FastEthernet0/0
+
+
+Arp таблица после пинга
+
+rostov#show arp        
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  192.168.1.1             -   c402.2f34.0000  ARPA   FastEthernet0/0
+Internet  192.168.1.2             0   c401.2f10.0000  ARPA   FastEthernet0/0
